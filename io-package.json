@@ -1,0 +1,106 @@
+{
+    "common": {
+        "name": "govee-api",
+        "version": "0.0.1",
+        "news": {
+            "0.0.1": {
+                "en": "initial release",
+                "de": "Erstveröffentlichung",
+                "ru": "Начальная версия",
+                "pt": "lançamento inicial",
+                "nl": "Eerste uitgave",
+                "fr": "Première version",
+                "it": "Versione iniziale",
+                "es": "Versión inicial",
+                "pl": "Pierwsze wydanie",
+                "uk": "Початкова версія",
+                "zh-cn": "首次出版"
+            }
+        },
+        "titleLang": {
+            "en": "Govee API",
+            "de": "Govee-API",
+            "ru": "Гови API",
+            "pt": "API Govee",
+            "nl": "Govee-API",
+            "fr": "API Govee",
+            "it": "API Govee",
+            "es": "API de Govee",
+            "pl": "Gove API",
+            "uk": "Govee API",
+            "zh-cn": "戈维 API"
+        },
+        "desc": {
+            "en": "Adapter to control Govee devices via API with API-Key.",
+            "de": "Adapter zur Steuerung von Govee-Geräten über API mit API-Key.",
+            "ru": "Адаптер для управления устройствами Govee через API с API-ключом.",
+            "pt": "Adaptador para controlar dispositivos Govee via API com API-Key.",
+            "nl": "Adapter om Govee-apparaten te bedienen via API met API-Key.",
+            "fr": "Adaptateur pour contrôler les appareils Govee via API avec API-Key.",
+            "it": "Adattatore per controllare i dispositivi Govee tramite API con API-Key.",
+            "es": "Adaptador para controlar dispositivos Govee vía API con API-Key.",
+            "pl": "Adapter do sterowania urządzeniami Govee poprzez API z API-Key.",
+            "uk": "Адаптер для керування пристроями Govee через API з API-ключем.",
+            "zh-cn": "通过 API 和 API-Key 控制 Govee 设备的适配器。"
+        },
+        "authors": ["Marc Lammers <marc@lammers.dev>"],
+        "keywords": ["Govee", "lights"],
+        "licenseInformation": {
+            "type": "free",
+            "license": "MIT"
+        },
+        "platform": "Javascript/Node.js",
+        "icon": "govee-api.png",
+        "enabled": true,
+        "extIcon": "https://raw.githubusercontent.com/marc2016/ioBroker.govee-api/main/admin/govee-api.png",
+        "readme": "https://github.com/marc2016/ioBroker.govee-api/blob/main/README.md",
+        "loglevel": "info",
+        "tier": 3,
+        "mode": "daemon",
+        "type": "iot-systems",
+        "compact": true,
+        "connectionType": "cloud",
+        "dataSource": "poll",
+        "adminUI": {
+            "config": "json"
+        },
+        "dependencies": [
+            {
+                "js-controller": ">=6.0.11"
+            }
+        ],
+        "globalDependencies": [
+            {
+                "admin": "7.0.23"
+            }
+        ]
+    },
+    "native": {
+        "option1": true,
+        "option2": "42"
+    },
+    "objects": [],
+    "instanceObjects": [
+        {
+            "_id": "info",
+            "type": "channel",
+            "common": {
+                "name": "Information"
+            },
+            "native": {}
+        },
+        {
+            "_id": "info.connection",
+            "type": "state",
+            "common": {
+                "role": "indicator.connected",
+                "name": "Device or service connected",
+                "type": "boolean",
+                "read": true,
+                "write": false,
+                "def": false
+            },
+            "native": {}
+        }
+    ]
+}
